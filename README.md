@@ -7,3 +7,8 @@ The issue was caused by the Lightspeed K-Series POS system failing to send the E
 <img width="1534" height="788" alt="configurationn" src="https://github.com/user-attachments/assets/c98c2c5c-fde6-4b32-af8c-8dd417ed12c3" />
 
 The ultimate goal is to install a buzzer that is triggered by the ESC/POS cash drawer opening command.
+
+# Solution
+The solution is to build a lightweight proxy that runs on a simple, low-power device. All print jobs will be routed through this device, where the proxy will forward the original data to the printer while injecting the required ESC/POS cash drawer opening command.
+<b>System Architecture</b>
+<img width="2616" height="160" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/12ce85f7-27e9-4c49-8742-cafbec0e71be" />
