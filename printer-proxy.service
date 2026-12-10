@@ -1,0 +1,36 @@
+[Unit]
+Description=Lightspeed Thermal Printer Proxy
+After=network-online.target
+Wants=network-online.target
+
+# Reboot if service repeatedly fails to start
+StartLimitIntervalSec=300
+StartLimitBurst=5
+StartLimitAction=reboot
+
+[Service]
+Type=simple
+
+User=dietpi
+Group=dietpi
+
+ExecStart=/usr/local/sbin/printer-proxy
+
+# Restart after unexpected failures
+Restart=on-failure
+RestartSec=5
+
+# Shutdown
+KillSignal=SIGTERM
+TimeoutStopSec=10
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+
+# Security
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
