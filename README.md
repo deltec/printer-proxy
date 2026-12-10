@@ -41,4 +41,33 @@ The buzzer used for testing is: Alarm buzzer for 80mm thermal printer pos
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/08ad28b0-7361-4805-ada3-1b2a50f04c56" />
 <img width="480" height="381" alt="image" src="https://github.com/user-attachments/assets/c9f9dad4-e0e1-415b-a86b-83daa0b74c3c" />
 
+# Compiling and Configuration
+
+<b>Run this line to compile the the c file on Raspberry Pi 2</b>
+gcc -O2 -Wall -Wextra -pthread ./printer-proxy.c -o /usr/local/sbin/printer-proxy
+
+<b>change the permission</b>
+chmod 755 /usr/local/sbin/printer-proxy
+
+<b>Change the target IP printer and port then move the file as follow</b>
+move the file printer-proxy.conf into /etc/printer-proxy.conf
+
+<b>change the permission</b>
+chmod 644 /etc/printer-proxy.conf
+
+<b>Setup the service. restart when fail and rebboot the system when fail more then 5 times</b>
+move the file printer-proxy.service into /etc/systemd/system/printer-proxy.service
+
+systemctl daemon-reload
+systemctl enable printer-proxy
+systemctl start printer-proxy
+
+
+
+
+
+
+
+
+
 
