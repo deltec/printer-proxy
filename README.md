@@ -1,2 +1,2 @@
 # printer-proxy
-Transparent Pass-Through Proxy with OpenDraws Character Injection for Buzzer Activation
+Transparent Pass-Through Proxy with OpenDrawer Character Injection (ESC/POS) for Buzzer Activation
