@@ -49,17 +49,19 @@ gcc -O2 -Wall -Wextra -pthread ./printer-proxy.c -o /usr/local/sbin/printer-prox
 <b>change the permission</b>
 chmod 755 /usr/local/sbin/printer-proxy
 
-<b>Change the target IP printer and port then move the file as follow</b>
+<b>Change the target IP printer and port then move the file as follow:</b>
 move the file printer-proxy.conf into /etc/printer-proxy.conf
 
-<b>change the permission</b>
+<b>change the permission:</b>
 chmod 644 /etc/printer-proxy.conf
 
-<b>Setup the service. restart when fail and rebboot the system when fail more then 5 times</b>
+<b>Setup the service. restart when fail and reboot the system when fail more then 5 times:</b>
 move the file printer-proxy.service into /etc/systemd/system/printer-proxy.service
 
 systemctl daemon-reload
+
 systemctl enable printer-proxy
+
 systemctl start printer-proxy
 
 
