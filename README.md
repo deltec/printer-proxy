@@ -34,3 +34,11 @@ The solution is to build a lightweight proxy that runs on a simple, low-power de
 Installed and tested on a <b>Raspberry Pi 2</b> running the <b>DietPi</b> operating system.
 
 The printer used for testing is the <b>POS80Gx</b>.
+
+The buzzer used for testing is: Alarm buzzer for 80mm thermal printer pos
+
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/835e0a6f-e40d-4155-9a83-d621c10abc20" />
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/08ad28b0-7361-4805-ada3-1b2a50f04c56" />
+<img width="480" height="381" alt="image" src="https://github.com/user-attachments/assets/c9f9dad4-e0e1-415b-a86b-83daa0b74c3c" />
+
+
